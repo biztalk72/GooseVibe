@@ -1,0 +1,1 @@
+document.addEventListener("mousemove", function(event) { var carousel = document.querySelector(".carousel"); var images = carousel.querySelectorAll("img"); images.forEach(function(image) { image.classList.remove("fade-in"); }); if (event.movementX > 0) { images.forEach(function(image) { image.classList.add("fade-in"); }); } });
